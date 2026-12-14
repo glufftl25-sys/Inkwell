@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>body{margin:0}[hidden]{display:none!important}</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#14302b">
 <title>Inkwell notes</title>
 <meta name="claude:search" content="A Markdown notes and to-do app with notebooks, tags, search, live preview, trash and import and export. Three panes: notebooks, note list, editor. Each person's notes are private to them.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -618,5 +622,6 @@ for(const [pane,prop] of [["rail","--w1"],["listpane","--w2"]]){
 applyPrefs();render();start();
 })();
 </script>
+<script>if("serviceWorker" in navigator&&location.protocol==="https:"||location.hostname==="localhost")navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
 </body>
 </html>
